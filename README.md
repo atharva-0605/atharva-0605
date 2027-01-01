@@ -182,16 +182,6 @@ An AI-powered platform for multilingual knowledge preservation, machine capacity
 
 ---
 
-## 💼 Experience
-
-### Technical Intern — Pantech E-Learning
-
-- Completed hands-on technical training in software development and architecture.
-- Strengthened programming, analytical and problem-solving skills through practical learning.
-- Completed specialized technical certification modules.
-
----
-
 ## 🎓 Education
 
 **Datta Meghe College of Engineering, Mumbai University**
