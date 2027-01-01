@@ -32,7 +32,6 @@ My projects combine machine learning, computer vision, generative AI, data analy
 | **University** | Mumbai University |
 | **CGPA** | 9.1/10 |
 | **Location** | Mumbai, Maharashtra, India |
-| **Experience** | Technical Intern — Pantech E-Learning |
 | **Interests** | AI/ML, Generative AI, Agentic Systems, Full-Stack Development |
 
 ---
