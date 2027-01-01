@@ -9,7 +9,7 @@ AI & Data Science Undergraduate | AI/ML | Generative AI | Full-Stack Development
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/atharva-pawar-16819b371/">
+  <a href="https://www.linkedin.com/in/atharva-pawar-dev/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   <a href="mailto:atharvapawar0605@gmail.com">
